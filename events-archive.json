@@ -464,6 +464,22 @@
    "time": "19:30",
    "url": "https://www.towertheatre.org/event/scott-bradlees-postmodern-jukebox---the-future-is-vintage-world-tour-11-22-26",
    "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: A Child's Tale",
+   "date": "2026-11-28",
+   "time": "13:30",
+   "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-28-26-at-130-pm",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: A Child's Tale",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-28-26-6-pm",
+   "type": "arts"
   }
  ]
 }
