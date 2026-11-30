@@ -480,6 +480,22 @@
    "time": "18:00",
    "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-28-26-6-pm",
    "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: A Child's Tale",
+   "date": "2026-11-29",
+   "time": "12:00",
+   "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-29-26-12-pm",
+   "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: A Child's Tale",
+   "date": "2026-11-29",
+   "time": "15:30",
+   "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-29-26-330-pm",
+   "type": "arts"
   }
  ]
 }
