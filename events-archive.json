@@ -496,6 +496,22 @@
    "time": "15:30",
    "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-29-26-330-pm",
    "type": "arts"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Jake Shimabukuro Holidays in Hawaii",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "url": "https://www.towertheatre.org/event/jake-shimabukuro-holidays-in-hawaii-12-1-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Cat Clyde w/ Dean Johnson",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
   }
  ]
 }
