@@ -512,6 +512,14 @@
    "time": "20:00:00",
    "url": "https://www.volcanictheatre.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "COYO Winter 2026 Concert",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/coyo-winter-2026-concert-12-2-26",
+   "type": "arts"
   }
  ]
 }
