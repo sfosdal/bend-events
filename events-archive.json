@@ -528,6 +528,22 @@
    "time": "19:00",
    "url": "https://bendticket.com/e/reb-and-the-good-news",
    "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Winter Lantern: Legend of Caerwyn",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/holiday-magic---the-winter-lantern---legend-of-caerwyn-12-5-26",
+   "type": "arts"
+  },
+  {
+   "venue": "Volcanic Theatre Pub",
+   "title": "Smells Like Nirvana",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.volcanictheatre.com/",
+   "type": "concert"
   }
  ]
 }
