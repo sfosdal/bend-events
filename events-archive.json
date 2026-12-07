@@ -544,6 +544,14 @@
    "time": "20:00:00",
    "url": "https://www.volcanictheatre.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Winter Lantern: Legend of Caerwyn",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.towertheatre.org/event/the-winter-lantern-legend-of-caerwyn-12-6-26",
+   "type": "arts"
   }
  ]
 }
