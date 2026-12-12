@@ -568,6 +568,22 @@
    "time": "19:30",
    "url": "https://www.towertheatre.org/event/the-jenner-fox-band-12-10-26",
    "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Let’s Watch! Holiday Movie Bingo",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://citizens4community.com/events/holiday-movie-bingo",
+   "type": "community"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Broadway In Bend",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/broadway-in-bend-12-11-2026",
+   "type": "arts"
   }
  ]
 }
