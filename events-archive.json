@@ -584,6 +584,30 @@
    "time": "19:00",
    "url": "https://www.towertheatre.org/event/broadway-in-bend-12-11-2026",
    "type": "arts"
+  },
+  {
+   "venue": "Old St. Francis School",
+   "title": "Holiday Gelatin Salad Show 2026",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://deschuteshistory.org/event/290401/",
+   "type": "community"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Central Oregon Mastersingers: Deck the Halls",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/central-oregon-mastersingers-deck-the-halls-12-12-26",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "SFF Presents Two Runner with Opener: Trinity Jane",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://aftontickets.com/TwoRunner",
+   "type": "concert"
   }
  ]
 }
