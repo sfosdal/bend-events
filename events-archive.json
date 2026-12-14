@@ -608,6 +608,22 @@
    "time": "19:00",
    "url": "https://aftontickets.com/TwoRunner",
    "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "Central Oregon Mastersingers: Deck the Halls",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://www.towertheatre.org/event/central-oregon-mastersingers-deck-the-halls-12-13-26",
+   "type": "arts"
+  },
+  {
+   "venue": "The Belfry",
+   "title": "Funhouse Tour 2: Making Movies & Rizo",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://bendticket.ticketsauce.com/e/making-movies-w-rizo",
+   "type": "concert"
   }
  ]
 }
