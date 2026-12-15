@@ -624,6 +624,14 @@
    "time": "19:00",
    "url": "https://bendticket.ticketsauce.com/e/making-movies-w-rizo",
    "type": "concert"
+  },
+  {
+   "venue": "Tower Theatre",
+   "title": "The Nutcracker: Symphony of Lights",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://www.towertheatre.org/event/the-nutcracker-symphony-of-lights-12-14-26",
+   "type": "arts"
   }
  ]
 }
